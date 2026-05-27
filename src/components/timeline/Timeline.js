@@ -15,16 +15,14 @@ function Timeline() {
       <TweetBox />
 
       {/* Post */}
-      <Post />
-      <Post />
-      <Post />
-      <Post />
-      <Post />
-      <Post />
-      <Post />
-      <Post />
-      <Post />
-      <Post />
+      <Post
+        displayName="プログラミングチュートリアル"
+        username="@programming_tutorial"
+        verified={true}
+        text="初めてのツイート．"
+        avatar="https://shincode.info/wp-content/uploads/2021/12/icon.png"
+        image="https://source.unsplash.com/random"
+      />
     </div>
   );
 }
